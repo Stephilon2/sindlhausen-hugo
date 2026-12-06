@@ -4,9 +4,6 @@ description: "Datenschutzerklärung"
 aliases: ["/datenschutzerklarung"]
 ---
 
-<!-- HINWEIS-ENTWURF: vor Freischaltung entfernen, sobald die Datenschutzerklärung geprüft und freigegeben ist. -->
-> **Hinweis:** Diese Datenschutzerklärung wird im Zuge des Umzugs dieser Website überarbeitet und kann sich noch ändern. Stand: November 2026.
-
 ## 1. Datenschutz auf einen Blick
 
 ### Allgemeine Hinweise
@@ -52,7 +49,6 @@ Die Domain sindlhausen.de wird bei der IONOS SE, Elgendorfer Str. 57, 56410 Mont
 
 Auch das E-Mail-Postfach unter der Adresse info@sindlhausen.de wird bei IONOS betrieben. E-Mails, die Sie an uns senden, werden daher auf den Servern von IONOS verarbeitet und gespeichert. Details entnehmen Sie der Datenschutzerklärung von IONOS: [https://www.ionos.de/datenschutzerklaerung](https://www.ionos.de/datenschutzerklaerung)
 
-<!-- TODO vor Freischaltung: Abschnitt IONOS nur belassen, solange Domain/DNS/E-Mail weiterhin bei IONOS liegen. -->
 
 ## 3. Cookies, lokale Speicherung und externe Inhalte
 
@@ -134,3 +130,5 @@ Sie haben das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen
 Wenn Sie die Verarbeitung Ihrer personenbezogenen Daten eingeschränkt haben, dürfen diese Daten – von ihrer Speicherung abgesehen – nur mit Ihrer Einwilligung oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen oder zum Schutz der Rechte einer anderen natürlichen oder juristischen Person oder aus Gründen eines wichtigen öffentlichen Interesses der Europäischen Union oder eines Mitgliedstaats verarbeitet werden.
 
 Quelle: [https://www.e-recht24.de](https://www.e-recht24.de)
+
+Stand: Dezember 2026
