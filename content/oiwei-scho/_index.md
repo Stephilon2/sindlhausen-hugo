@@ -3,7 +3,7 @@ title: "Oiwei scho"
 description: "Traditionen in Sindlhausen"
 ---
 
-{{< section title="Bittgang" image="/images/tradition/bittgang/OG_bittgang-birkenstein_1942.jpg" alt="Bittgang nach Birkenstein, historische Aufnahme von 1942" bg="light" orientation="left" link="/oiwei-scho/bittgang/" linktext="Zur Bildergalerie" >}}
+{{< section title="Bittgang" image="/images/tradition/bittgang/UNK_votivtafel-1863.jpg" alt="Votivtafel der Ortsgemeinde Sindlhausen zum Gelöbnis von 1863" bg="light" orientation="left" link="/oiwei-scho/bittgang/" linktext="Zur Bildergalerie" >}}
 Seit 1863 ist die Tradition des Bittganges der Sindlhauser nach Birkenstein. Diese Tradition geht auf ein Gelöbnis der Sindlhauser zurück, nachdem in sieben aufeinanderfolgenden Jahren durch Hagelschlag jedesmal auf den Feldern Totalschaden entstand. Seit dem 100. Bittgang wird von Hundham aus gegangen.
 {{< /section >}}
 

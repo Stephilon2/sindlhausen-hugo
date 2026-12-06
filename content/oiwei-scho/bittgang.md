@@ -3,7 +3,7 @@ title: "Bittgang"
 description: "Der Bittgang der Sindlhauser nach Birkenstein"
 ---
 
-{{< gallery title="Bittgang" bg="light" images="/images/tradition/bittgang/OG_bittgang-01.JPG|Bittgang;/images/tradition/bittgang/OG_bittgang-02.JPG|Bittgang" >}}
+{{< gallery title="Bittgang" bg="light" images="/images/tradition/bittgang/UNK_votivtafel-1863.jpg|Votivtafel der Ortsgemeinde Sindlhausen zum Gelöbnis von 1863;/images/tradition/bittgang/OG_bittgang-01.JPG|Bittgang;/images/tradition/bittgang/OG_bittgang-02.JPG|Bittgang" >}}
 Seit 1863 ist die Tradition des Bittganges der Sindlhauser nach Birkenstein. Diese Tradition geht auf ein Gelöbnis der Sindlhauser zurück, nachdem in sieben aufeinanderfolgenden Jahren durch Hagelschlag jedesmal auf den Feldern Totalschaden entstand. Seit dem 100. Bittgang wird von Hundham aus gegangen.
 {{< /gallery >}}
 
